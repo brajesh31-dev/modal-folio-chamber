@@ -1,0 +1,17 @@
+name: Chamber behavior issue
+description: Report reproducible fictional dialog behavior
+title: "[Chamber] "
+body:
+  - type: textarea
+    id: state
+    attributes:
+      label: Mode, fictional plate, close action and viewport
+      description: No private information.
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Expected and actual focus, receipt and state
+    validations:
+      required: true
