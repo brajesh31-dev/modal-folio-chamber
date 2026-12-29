@@ -1,0 +1,3 @@
+# Accessibility
+
+Actual dialog has a visible title referenced by aria-labelledby. First native select receives focus after opening. Native modal top layer prevents outside focus; natural Tab order connects labelled selects and Cancel/Apply. Nonmodal permits outside focus. Native cancel event dismisses with explicit escape reason, and native form method dialog closes with submitter value. Close re-enables and restores focus to invoking button. No fake modal or custom focus-trap JS. Exact text receipts, clear status announcements, visible focus and bounded responsive dialog geometry support usage. Browser checks focus, keyboard and touch; not a complete assistive-technology conformance claim.
