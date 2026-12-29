@@ -1,0 +1,3 @@
+# Verification
+
+Node fixture independently enumerates 36×36 configurations ×2 modes ×3 outcomes = 7,776 transitions; verifies exact detached states, 2,520 changed Apply results and malformed bounds. Hosted eight journeys enter from homepage, check actual native open/:modal/returnValue, tab and background focus, Escape cancel and native form close, restored focus, nonmodal probe, draft isolation, SVG mark geometry, Undo/reset, no-op apply, first-party GET-only, routes/custom404, strict overflow and page errors. Pages deployment depends on successful verification; CodeQL uses full JS extraction and Actions analysis. Actual hosting results pending execution.
